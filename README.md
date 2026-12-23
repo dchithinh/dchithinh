@@ -1,154 +1,170 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:2c5364,100:00b4d8&height=200&section=header&text=Thinh%20Do&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Firmware%20Engineer%20%E2%80%A2%20Bare-Metal%20%E2%80%A2%20Embedded%20Linux&descSize=16&descAlignY=55" width="100%" alt="Header"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,25:203a43,50:2c5364,75:00d4aa,100:0f2027&height=220&section=header&text=Thinh%20Do&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Firmware%20Engineer%20%7C%20Bare-Metal%20Enthusiast%20%7C%20Embedded%20Linux&descSize=18&descAlignY=55&descAlign=50"/>
 
-<!-- Typing SVG -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=No+HAL.+No+LL.+Just+raw+registers.;Building+bare-metal+STM32+drivers;Embedded+Linux+%7C+LVGL+Touch+UIs;From+bootloader+to+userspace&font=Fira+Code&center=true&width=440&height=45&color=00b4d8&vCenter=true&pause=1000&size=22" alt="Typing SVG"/>
-  </a>
-</p>
+<div align="center">
 
-<!-- Social badges -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/thinhdochi/">
-    <img alt="LinkedIn" title="Connect on LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/dchithinh?tab=repositories&sort=stargazers">
-    <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/dchithinh?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=star&label=Stars"/>
-  </a>
-  <a href="https://github.com/dchithinh?tab=followers">
-    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/dchithinh?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
-  </a>
-  <img alt="views" title="Profile views" src="https://komarev.com/ghpvc/?username=dchithinh&color=0e75b6&style=for-the-badge&label=Views"/>
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=600&height=70&lines=%3E+Building+at+the+register+level+%F0%9F%94%A7;%3E+No+HAL%2C+no+LL%2C+just+raw+registers+%E2%9A%A1;%3E+From+bootloader+to+userspace+%F0%9F%90%A7;%3E+LVGL+touch+UIs+on+microcontrollers+%F0%9F%96%A5%EF%B8%8F" alt="Typing SVG" /></a>
 
 <br/>
 
-<!-- About Me -->
-<details open>
-  <summary><h2>⚡ About Me</h2></summary>
+[![LinkedIn](https://img.shields.io/badge/-thinhdochi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thinhdochi/)
+[![GitHub](https://img.shields.io/badge/-dchithinh-181717?style=flat&logo=github&logoColor=white)](https://github.com/dchithinh)
+![Profile Views](https://komarev.com/ghpvc/?username=dchithinh&color=00d4aa&style=flat&label=Profile+Views)
 
-  <img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding"/>
+</div>
 
-  - 🔧 **Firmware Engineer** specializing in bare-metal embedded systems
-  - 🏗️ Building **register-level STM32 driver libraries** from scratch
-  - 🐧 Exploring **Embedded Linux** with Yocto & Buildroot
-  - 🖥️ Creating **touch UIs with LVGL** on microcontrollers
-  - 🔬 Daily tools: **C** + **GDB** + **OpenOCD** + **Logic Analyzer**
-  - ⚡ Philosophy: *"No HAL, no LL — just raw registers"*
-  - 💬 Ask me about **STM32, bare-metal drivers, SPI/I2C/UART**
-  - 🤝 Open to **firmware roles** & **embedded consulting**
+---
 
-  <br clear="right"/>
-</details>
+## `> whoami` 🧑‍💻
 
-<!-- Tech Stack -->
-<details open>
-  <summary><h2>🛠️ Languages & Tools</h2></summary>
+```c
+/**
+ *  ╔══════════════════════════════════════════════════════════════╗
+ *  ║                     FIRMWARE ENGINEER                       ║
+ *  ╠══════════════════════════════════════════════════════════════╣
+ *  ║  Name     : Thinh Do                                        ║
+ *  ║  Role     : Firmware / Embedded Systems Engineer             ║
+ *  ║  Location : Vietnam 🇻🇳                                     ║
+ *  ║  Focus    : STM32 · Embedded Linux · Bare-Metal Drivers      ║
+ *  ╠══════════════════════════════════════════════════════════════╣
+ *  ║  "I talk to hardware so software doesn't have to."           ║
+ *  ╚══════════════════════════════════════════════════════════════╝
+ */
 
-  <h3>👨‍💻 Languages</h3>
+#include "engineer.h"
 
-  <p>
-    <a href="#"><img alt="C" src="https://custom-icon-badges.demolab.com/badge/C-03599C.svg?style=for-the-badge&logo=c-in-hexagon&logoColor=white"></a>
-    <a href="#"><img alt="C++" src="https://custom-icon-badges.demolab.com/badge/C++-9C033A.svg?style=for-the-badge&logo=cpp2&logoColor=white"></a>
-    <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white"></a>
-    <a href="#"><img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white"></a>
-    <a href="#"><img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000.svg?style=for-the-badge&logo=markdown&logoColor=white"></a>
-  </p>
+int main(void) {
+    engineer_t thinh = {
+        .languages    = { "C", "C++", "Python", "Shell" },
+        .platforms    = { "STM32F4xx", "ESP32", "Raspberry Pi", "Yocto" },
+        .expertise    = { "Register-level drivers", "RTOS", "Bootloaders",
+                          "Touch UI (LVGL)", "Embedded Linux", "SPI/I2C/UART" },
+        .currently    = "Building bare-metal driver kits & touch UIs",
+        .open_to      = "Firmware roles, embedded consulting, open-source collabs"
+    };
 
-  <h3>🔩 Embedded & Hardware</h3>
+    while (1) {
+        learn(&thinh);
+        build(&thinh);
+        share(&thinh);  // <-- you are here
+    }
+}
+```
 
-  <p>
-    <a href="#"><img alt="STM32" src="https://img.shields.io/badge/STM32-03234B.svg?style=for-the-badge&logo=stmicroelectronics&logoColor=white"></a>
-    <a href="#"><img alt="ARM" src="https://img.shields.io/badge/ARM_Cortex--M-0091BD.svg?style=for-the-badge&logo=arm&logoColor=white"></a>
-    <a href="#"><img alt="ESP32" src="https://img.shields.io/badge/ESP32-E7352C.svg?style=for-the-badge&logo=espressif&logoColor=white"></a>
-    <a href="#"><img alt="FreeRTOS" src="https://img.shields.io/badge/FreeRTOS-00C853.svg?style=for-the-badge&logoColor=white"></a>
-    <a href="#"><img alt="LVGL" src="https://img.shields.io/badge/LVGL-A80030.svg?style=for-the-badge&logoColor=white"></a>
-    <a href="#"><img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry_Pi-A22846.svg?style=for-the-badge&logo=raspberrypi&logoColor=white"></a>
-    <a href="#"><img alt="Embedded Linux" src="https://img.shields.io/badge/Embedded_Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black"></a>
-    <a href="#"><img alt="Yocto" src="https://img.shields.io/badge/Yocto-2B394B.svg?style=for-the-badge&logoColor=white"></a>
-  </p>
+---
 
-  <h3>🧰 Tools & Environment</h3>
+## 🛠️ Tech Arsenal
 
-  <p>
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=git&logoColor=white"></a>
-    <a href="#"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"></a>
-    <a href="#"><img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C.svg?style=for-the-badge&logo=cmake&logoColor=white"></a>
-    <a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black"></a>
-    <a href="#"><img alt="Vim" src="https://img.shields.io/badge/Vim-019733.svg?style=for-the-badge&logo=vim&logoColor=white"></a>
-    <a href="#"><img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white"></a>
-    <a href="#"><img alt="GDB" src="https://custom-icon-badges.demolab.com/badge/GDB-333333.svg?style=for-the-badge&logo=terminal&logoColor=white"></a>
-    <a href="#"><img alt="OpenOCD" src="https://custom-icon-badges.demolab.com/badge/OpenOCD-444444.svg?style=for-the-badge&logo=plug&logoColor=white"></a>
-  </p>
-</details>
+<div align="center">
 
-<!-- Featured Projects -->
-<details open>
-  <summary><h2>🏗️ Featured Projects</h2></summary>
-
-  <p align="left">
-    <a href="https://github.com/dchithinh/stm32f4-bare-driver-kit"><img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f4-bare-driver-kit&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&show_icons=false" alt="stm32f4-bare-driver-kit"></a>
-    <a href="https://github.com/dchithinh/stm32f407-app-selector"><img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f407-app-selector&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&show_icons=false" alt="stm32f407-app-selector"></a>
-    <a href="https://github.com/dchithinh/MicroPomo"><img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=MicroPomo&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&show_icons=false" alt="MicroPomo"></a>
-    <a href="https://github.com/dchithinh/mastering-embeded-linux-programming"><img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=mastering-embeded-linux-programming&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&show_icons=false" alt="mastering-embeded-linux-programming"></a>
-    <a href="https://github.com/dchithinh/stm32f407xx_pomodoro"><img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f407xx_pomodoro&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&show_icons=false" alt="stm32f407xx_pomodoro"></a>
-    <a href="https://github.com/dchithinh/pcb-lab"><img width="278" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=pcb-lab&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&show_icons=false" alt="pcb-lab"></a>
-  </p>
-
-  <a href="https://github.com/dchithinh?tab=repositories&sort=stargazers"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-All%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
-</details>
-
-<!-- GitHub Stats -->
-<details open>
-  <summary><h2>📊 Stats & Activity</h2></summary>
-
-  <p align="center">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dchithinh&show_icons=true&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&icon_color=F8D866&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dchithinh&layout=compact&theme=react&bg_color=1F222E&title_color=00b4d8&hide_border=true&langs_count=8" alt="Top Languages"/>
-  </p>
-
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=dchithinh&theme=react&bg_color=1F222E&hide_border=true&ring=00b4d8&fire=FF6600&currStreakLabel=00b4d8" alt="Streak Stats"/>
-  </p>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dchithinh&bg_color=1F222E&color=00b4d8&line=00b4d8&point=F8D866&area_color=00b4d8&area=true&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity Graph"/>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=dchithinh&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="Trophies"/>
-</details>
-
-<!-- Snake -->
-<details open>
-  <summary><h2>🐍 Contribution Snake</h2></summary>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dchithinh/dchithinh/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dchithinh/dchithinh/output/github-snake.svg"/>
-    <img alt="github-snake" src="https://raw.githubusercontent.com/dchithinh/dchithinh/output/github-snake-dark.svg"/>
-  </picture>
-</details>
-
-<!-- Connect -->
-<h2 align="center">🤝 Let's Connect</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/thinhdochi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/dchithinh">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+### ⚡ Languages
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,bash&theme=dark" alt="Languages" />
 </p>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react" alt="Quote"/>
+### 🔩 Embedded & Hardware
+<p>
+<a href="https://www.st.com/en/microcontrollers-microprocessors/stm32f4-series.html"><img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32"/></a>
+<a href="https://www.arm.com"><img src="https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="ARM"/></a>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+<img src="https://img.shields.io/badge/FreeRTOS-00C853?style=for-the-badge&logoColor=white" alt="FreeRTOS"/>
+<img src="https://img.shields.io/badge/LVGL-A80030?style=for-the-badge&logoColor=white" alt="LVGL"/>
+<img src="https://img.shields.io/badge/Embedded_Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Embedded Linux"/>
+<img src="https://img.shields.io/badge/Yocto-00599C?style=for-the-badge&logoColor=white" alt="Yocto"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="RPi"/>
 </p>
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"/>
+### 🧰 Tools & Environment
+<p>
+<img src="https://skillicons.dev/icons?i=git,docker,cmake,linux,vim,vscode&theme=dark" alt="Tools" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00b4d8&height=100&section=footer" width="100%"/>
+</div>
+
+---
+
+## 🏗️ Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/dchithinh/stm32f4-bare-driver-kit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f4-bare-driver-kit&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/dchithinh/stm32f407-app-selector">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f407-app-selector&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/dchithinh/MicroPomo">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=MicroPomo&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/dchithinh/mastering-embeded-linux-programming">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=mastering-embeded-linux-programming&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/dchithinh/stm32f407xx_pomodoro">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f407xx_pomodoro&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/dchithinh/pcb-lab">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=pcb-lab&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=dchithinh&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9&ring_color=00d4aa&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dchithinh&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&langs_count=8" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=dchithinh&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D4AA&fire=00D4AA&currStreakLabel=00D4AA&sideLabels=C9D1D9&dates=555555&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dchithinh&bg_color=0d1117&color=00d4aa&line=00d4aa&point=ffffff&area_color=0d1117&area=true&hide_border=true" width="95%"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=dchithinh&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" width="95%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+<a href="https://www.linkedin.com/in/thinhdochi/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/dchithinh">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote"/>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dchithinh/dchithinh/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dchithinh/dchithinh/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/dchithinh/dchithinh/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,25:203a43,50:2c5364,75:00d4aa,100:0f2027&height=120&section=footer"/>
