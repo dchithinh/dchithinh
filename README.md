@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:2c5364,100:00b4d8&height=200&section=header&text=Thinh%20Do&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Firmware%20Engineer%20%E2%80%A2%20Bare-Metal%20%E2%80%A2%20RTOS&descSize=16&descAlignY=55&descColor=ffffff" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00b4d8&height=200&section=header&text=Thinh%20Do&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Firmware%20Engineer%20%E2%80%A2%20Bare-Metal%20%E2%80%A2%20RTOS&descSize=16&descAlignY=55&descColor=ffffff" width="100%" alt="Header"/>
 </p>
 
 <!-- Typing SVG -->
