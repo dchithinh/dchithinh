@@ -84,11 +84,12 @@
 <details open>
   <summary><h2>🏗️ Featured Projects</h2></summary>
 
-  | | |
-  |---|---|
-  | 📦 [**stm32f4-bare-driver-kit**](https://github.com/dchithinh/stm32f4-bare-driver-kit) — Register-level STM32F407 drivers, no HAL/LL | 🚀 [**stm32f407-app-selector**](https://github.com/dchithinh/stm32f407-app-selector) — Second-stage bootloader with SD card & touch UI |
-  | ⏱️ [**MicroPomo**](https://github.com/dchithinh/MicroPomo) — Cross-platform Pomodoro timer with LVGL | 🐧 [**mastering-embeded-linux**](https://github.com/dchithinh/mastering-embeded-linux-programming) — Hands-on embedded Linux labs |
-  | 🖥️ [**stm32f407xx_pomodoro**](https://github.com/dchithinh/stm32f407xx_pomodoro) — ILI9341 TFT LCD via SPI on STM32F407 | 🔌 [**pcb-lab**](https://github.com/dchithinh/pcb-lab) — PCB design experiments & reference layouts |
+  - 📦 [**stm32f4-bare-driver-kit**](https://github.com/dchithinh/stm32f4-bare-driver-kit) — Register-level STM32F407 drivers
+  - 🚀 [**stm32f407-app-selector**](https://github.com/dchithinh/stm32f407-app-selector) — Bootloader with SD card & touch UI
+  - ⏱️ [**MicroPomo**](https://github.com/dchithinh/MicroPomo) — Pomodoro timer with LVGL
+  - 🖥️ [**stm32f407xx_pomodoro**](https://github.com/dchithinh/stm32f407xx_pomodoro) — ILI9341 TFT LCD via SPI
+  - 🐧 [**mastering-embeded-linux**](https://github.com/dchithinh/mastering-embeded-linux-programming) — Embedded Linux labs
+
 
   <a href="https://github.com/dchithinh?tab=repositories&sort=stargazers"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-All%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
 </details>
@@ -118,7 +119,7 @@
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react" alt="Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" alt="Quote"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00b4d8&height=100&section=footer" width="100%"/>
