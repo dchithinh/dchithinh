@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:2c5364,100:00b4d8&height=200&section=header&text=Thinh%20Do&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Firmware%20Engineer%20%E2%80%A2%20Bare-Metal%20%E2%80%A2%20RTOS&descSize=16&descAlignY=55&descColor=ffffff" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:2c5364,100:00b4d8&height=200&section=header&text=Thinh%20Do&fontSize=60&fontColor=38bdf8&animation=twinkling&fontAlignY=35&desc=Firmware%20Engineer%20%E2%80%A2%20Bare-Metal%20%E2%80%A2%20RTOS&descSize=16&descAlignY=55&descColor=7dd3fc" width="100%" alt="Header"/>
 </p>
 
 <!-- Typing SVG -->
@@ -84,24 +84,11 @@
 <details open>
   <summary><h2>🏗️ Featured Projects</h2></summary>
 
-  <a href="https://github.com/dchithinh/stm32f4-bare-driver-kit">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f4-bare-driver-kit&theme=react&border_color=1a1b27&bg_color=1a1b27" />
-  </a>
-  <a href="https://github.com/dchithinh/stm32f407-app-selector">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f407-app-selector&theme=react&border_color=1a1b27&bg_color=1a1b27" />
-  </a>
-  <a href="https://github.com/dchithinh/MicroPomo">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=MicroPomo&theme=react&border_color=1a1b27&bg_color=1a1b27" />
-  </a>
-  <a href="https://github.com/dchithinh/stm32f407xx_pomodoro">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=stm32f407xx_pomodoro&theme=react&border_color=1a1b27&bg_color=1a1b27" />
-  </a>
-  <a href="https://github.com/dchithinh/mastering-embeded-linux-programming">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=mastering-embeded-linux-programming&theme=react&border_color=1a1b27&bg_color=1a1b27" />
-  </a>
-  <a href="https://github.com/dchithinh/pcb-lab">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dchithinh&repo=pcb-lab&theme=react&border_color=1a1b27&bg_color=1a1b27" />
-  </a>
+  | | |
+  |---|---|
+  | 📦 [**stm32f4-bare-driver-kit**](https://github.com/dchithinh/stm32f4-bare-driver-kit) — Register-level STM32F407 drivers, no HAL/LL | 🚀 [**stm32f407-app-selector**](https://github.com/dchithinh/stm32f407-app-selector) — Second-stage bootloader with SD card & touch UI |
+  | ⏱️ [**MicroPomo**](https://github.com/dchithinh/MicroPomo) — Cross-platform Pomodoro timer with LVGL | 🐧 [**mastering-embeded-linux**](https://github.com/dchithinh/mastering-embeded-linux-programming) — Hands-on embedded Linux labs |
+  | 🖥️ [**stm32f407xx_pomodoro**](https://github.com/dchithinh/stm32f407xx_pomodoro) — ILI9341 TFT LCD via SPI on STM32F407 | 🔌 [**pcb-lab**](https://github.com/dchithinh/pcb-lab) — PCB design experiments & reference layouts |
 
   <a href="https://github.com/dchithinh?tab=repositories&sort=stargazers"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-All%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
 </details>
