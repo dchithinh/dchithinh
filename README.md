@@ -49,34 +49,34 @@
   <h3>👨‍💻 Languages</h3>
 
   <p>
-    <img alt="C" src="https://img.shields.io/badge/C-1a1b27.svg?style=for-the-badge&logo=c&logoColor=00b4d8">
-    <img alt="C++" src="https://img.shields.io/badge/C++-1a1b27.svg?style=for-the-badge&logo=cplusplus&logoColor=00b4d8">
-    <img alt="Python" src="https://img.shields.io/badge/Python-1a1b27.svg?style=for-the-badge&logo=python&logoColor=00b4d8">
-    <img alt="Bash" src="https://img.shields.io/badge/Bash-1a1b27.svg?style=for-the-badge&logo=gnubash&logoColor=00b4d8">
+    <img alt="C" src="https://img.shields.io/badge/C-03599C.svg?style=flat-square&logo=c&logoColor=white">
+    <img alt="C++" src="https://img.shields.io/badge/C++-00599C.svg?style=flat-square&logo=cplusplus&logoColor=white">
+    <img alt="Python" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat-square&logo=python&logoColor=white">
+    <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25.svg?style=flat-square&logo=gnubash&logoColor=white">
   </p>
 
   <h3>🔩 Embedded & Hardware</h3>
 
   <p>
-    <img alt="STM32" src="https://img.shields.io/badge/STM32-1a1b27.svg?style=for-the-badge&logo=stmicroelectronics&logoColor=00b4d8">
-    <img alt="ARM Cortex-M" src="https://img.shields.io/badge/ARM_Cortex--M-1a1b27.svg?style=for-the-badge&logo=arm&logoColor=00b4d8">
-    <img alt="RP2040" src="https://img.shields.io/badge/RP2040-1a1b27.svg?style=for-the-badge&logo=raspberrypi&logoColor=00b4d8">
-    <img alt="ESP32" src="https://img.shields.io/badge/ESP32-1a1b27.svg?style=for-the-badge&logo=espressif&logoColor=00b4d8">
-    <img alt="FreeRTOS" src="https://img.shields.io/badge/FreeRTOS-1a1b27.svg?style=for-the-badge&logoColor=00b4d8">
-    <img alt="LVGL" src="https://img.shields.io/badge/LVGL-1a1b27.svg?style=for-the-badge&logoColor=00b4d8">
+    <img alt="STM32" src="https://img.shields.io/badge/STM32-03234B.svg?style=flat-square&logo=stmicroelectronics&logoColor=white">
+    <img alt="ARM Cortex-M" src="https://img.shields.io/badge/ARM_Cortex--M-0091BD.svg?style=flat-square&logo=arm&logoColor=white">
+    <img alt="RP2040" src="https://img.shields.io/badge/RP2040-A22846.svg?style=flat-square&logo=raspberrypi&logoColor=white">
+    <img alt="ESP32" src="https://img.shields.io/badge/ESP32-E7352C.svg?style=flat-square&logo=espressif&logoColor=white">
+    <img alt="FreeRTOS" src="https://img.shields.io/badge/FreeRTOS-00C853.svg?style=flat-square&logoColor=white">
+    <img alt="LVGL" src="https://img.shields.io/badge/LVGL-A80030.svg?style=flat-square&logoColor=white">
   </p>
 
   <h3>🧰 Tools & Environment</h3>
 
   <p>
-    <img alt="Git" src="https://img.shields.io/badge/Git-1a1b27.svg?style=for-the-badge&logo=git&logoColor=00b4d8">
-    <img alt="Docker" src="https://img.shields.io/badge/Docker-1a1b27.svg?style=for-the-badge&logo=docker&logoColor=00b4d8">
-    <img alt="CMake" src="https://img.shields.io/badge/CMake-1a1b27.svg?style=for-the-badge&logo=cmake&logoColor=00b4d8">
-    <img alt="Linux" src="https://img.shields.io/badge/Linux-1a1b27.svg?style=for-the-badge&logo=linux&logoColor=00b4d8">
-    <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-1a1b27.svg?style=for-the-badge&logo=visualstudiocode&logoColor=00b4d8">
-    <img alt="STM32CubeIDE" src="https://img.shields.io/badge/STM32CubeIDE-1a1b27.svg?style=for-the-badge&logo=stmicroelectronics&logoColor=00b4d8">
-    <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-1a1b27.svg?style=for-the-badge&logo=platformio&logoColor=00b4d8">
-    <img alt="GDB" src="https://img.shields.io/badge/GDB-1a1b27.svg?style=for-the-badge&logoColor=00b4d8">
+    <img alt="Git" src="https://img.shields.io/badge/Git-F05032.svg?style=flat-square&logo=git&logoColor=white">
+    <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?style=flat-square&logo=docker&logoColor=white">
+    <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C.svg?style=flat-square&logo=cmake&logoColor=white">
+    <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624.svg?style=flat-square&logo=linux&logoColor=black">
+    <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC.svg?style=flat-square&logo=visualstudiocode&logoColor=white">
+    <img alt="STM32CubeIDE" src="https://img.shields.io/badge/STM32CubeIDE-03234B.svg?style=flat-square&logo=stmicroelectronics&logoColor=white">
+    <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-F5822A.svg?style=flat-square&logo=platformio&logoColor=white">
+    <img alt="GDB" src="https://img.shields.io/badge/GDB-333333.svg?style=flat-square&logoColor=white">
   </p>
 </details>
 
