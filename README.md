@@ -38,6 +38,7 @@
   - 🐧 Linux concepts: **IPC (pipe, shared memory, message queue), threads, processes, mutexes, semaphores, sockets, TCP/IP stack**
   - 🚀 Built **custom bootloaders**, **touch UIs with LVGL**, and peripheral driver libraries from scratch
   - 🔬 Debugging & tools: **GDB, OpenOCD, Logic Analyzer, Oscilloscope, JTAG/SWD**
+  - 🤝 Open to **firmware roles** & **embedded consulting**
 
 </details>
 
